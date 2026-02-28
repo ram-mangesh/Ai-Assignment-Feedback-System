@@ -1,0 +1,14 @@
+
+WELCOME
+
+This is a sample TXT file.
+
+You can use this file for:
+- Project documentation
+- Notes
+- Testing file upload/download
+- Any purpose you like
+
+Created by ChatGPT.
+
+Have a nice day 🙂
